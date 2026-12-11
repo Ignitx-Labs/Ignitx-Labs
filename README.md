@@ -1,21 +1,5 @@
 # 🚀 Ignitx Labs  
 
-**Ignitx Labs** is the innovation arm of **Ignitx Strategies** — a boutique consulting & creative firm based in Dubai.  
-We are a collective of builders, hackers, and creators obsessed with turning bold ideas into **real products, fast**.  
-
-We live at the intersection of **AI ⚡ automation ⚡ creativity** — designing and shipping code, tools, and experiments that move projects from *concept → execution* in record time.  
-
----
-
-## 🔥 What We Do  
-
-- ⚡ **MVP Development** → Ship ideas into working prototypes, fast  
-- 🤖 **AI & Automation** → GPT-powered workflows, n8n pipelines, custom assistants  
-- 📊 **Business Tools** → Timesheet automation, reporting frameworks, data dashboards  
-- 🎨 **Creative Tech** → AI-generated content, branded assets, storytelling pipelines  
-
----
-
 ## 🛠️ Tech Playground  
 
 We build with whatever gets the job done, but these are our weapons of choice:  
@@ -59,11 +43,6 @@ We’re always open to:
 - 🔓 Collaborating on open-source tools  
 - 🧩 Partnering with founders, agencies & brands  
 - 🛠️ Building custom MVPs, dashboards, and AI solutions  
-
-📬 **Reach us**:  
-- 🌐 Website: *coming soon* → [ignitx.ai](https://ignitx.ai)  
-- ✉️ Email: info@ignitx.ai  
-- 💼 LinkedIn: [Ignitx Strategies](https://www.linkedin.com/company/ignite-strategies)  
 
 ---
 
