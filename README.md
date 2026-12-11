@@ -1,4 +1,6 @@
 # 🚀 Ignitx Labs  
+We have fun with tech.
+
 
 ## 🛠️ Tech Playground  
 
